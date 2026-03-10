@@ -1,0 +1,12 @@
+langchain
+langchain-openai
+langchain-core
+langgraph
+chromadb
+athina
+groq
+litellm
+sentence-transformers
+python-dotenv
+pandas
+pytest
