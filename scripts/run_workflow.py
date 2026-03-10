@@ -1,10 +1,10 @@
 import sys
-from src.corrective_rag.logger import get_logger
-from src.corrective_rag.config import settings
-from src.corrective_rag.data_loader import load_and_split
-from src.corrective_rag.embeddings import get_embeddings
-from src.corrective_rag.vectorstore import build_vectorstore, get_retriever
-from src.corrective_rag.graph_workflow import build_workflow
+from src import get_logger
+from src import settings
+from src import load_and_split
+from src import get_embeddings
+from src import build_vectorstore, get_retriever
+from src import build_workflow
 from langchain_community.tools.tavily_search import TavilySearchResults
 
 logger = get_logger(__name__)

@@ -1,8 +1,7 @@
-from langchain import hub
 from langchain_core.output_parsers import StrOutputParser
 from langchain.prompts import ChatPromptTemplate
 from langchain_openai import ChatOpenAI
-from .logger import get_logger
+from src import get_logger
 
 logger = get_logger(__name__)
 

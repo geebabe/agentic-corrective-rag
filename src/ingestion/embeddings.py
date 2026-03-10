@@ -1,5 +1,5 @@
 from langchain_openai import OpenAIEmbeddings
-from .logger import get_logger
+from src import get_logger
 
 logger = get_logger(__name__)
 

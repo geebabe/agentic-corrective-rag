@@ -2,7 +2,7 @@ from langchain.document_loaders import CSVLoader
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 from typing import List
 from langchain.schema import Document
-from .logger import get_logger
+from src.utils.logger import get_logger
 from .config import settings
 
 logger = get_logger(__name__)

@@ -1,7 +1,7 @@
 from langchain.vectorstores import Chroma
 from typing import List
 from langchain.schema import Document
-from .logger import get_logger
+from src import get_logger
 
 logger = get_logger(__name__)
 
